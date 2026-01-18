@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi San Valentín?</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi San Valentín?</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Celebration Background (Initially Hidden) -->
+    <div id="celebration-bg" class="celebration-container"></div>
+
+    <div class="container">
+        <!-- Question Section -->
+        <div id="question-section" class="visible">
+            <!-- Authentic Kuromi Style SVG - Neutral/Cute -->
+            <svg class="kuromi-icon" viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+                <!-- Hood Ears -->
+                <path d="M40 60 Q20 20 60 40 L50 60 Z" fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+                <path d="M160 60 Q180 20 140 40 L150 60 Z" fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+
+                <!-- Hood Main Shape -->
+                <path
+                    d="M50 60 C30 60 20 90 20 110 C20 150 50 170 100 170 C150 170 180 150 180 110 C180 90 170 60 150 60 Q100 40 50 60 Z"
+                    fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+
+                <!-- Jester Ear Tips (Balls) -->
+                <circle cx="35" cy="25" r="8" fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+                <circle cx="165" cy="25" r="8" fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+
+                <!-- Face (White) -->
+                <ellipse cx="100" cy="115" rx="60" ry="45" fill="#FFFFFF" stroke="#0a0a2a" stroke-width="2" />
+
+                <!-- Eyes (Larger, Separated, Lashes, Shine) -->
+                <g fill="#1A1A1A">
+                    <!-- Left Eye -->
+                    <ellipse cx="75" cy="115" rx="8" ry="11" />
+                    <circle cx="77" cy="112" r="2.5" fill="white" /> <!-- Shine -->
+                    <!-- Lashes L -->
+                    <path d="M68 110 L63 105" stroke="#1A1A1A" stroke-width="2" />
+                    <path d="M68 115 L62 115" stroke="#1A1A1A" stroke-width="2" />
+
+                    <!-- Right Eye -->
+                    <ellipse cx="125" cy="115" rx="8" ry="11" />
+                    <circle cx="127" cy="112" r="2.5" fill="white" /> <!-- Shine -->
+                    <!-- Lashes R -->
+                    <path d="M132 110 L137 105" stroke="#1A1A1A" stroke-width="2" />
+                    <path d="M132 115 L138 115" stroke="#1A1A1A" stroke-width="2" />
+                </g>
+
+                <!-- Nose (Oval Horizontal, Darker Pink) -->
+                <ellipse cx="100" cy="125" rx="4" ry="2.5" fill="#ff99cc" />
+
+                <!-- Mouth -->
+                <path d="M95 135 Q100 140 105 135" stroke="#0a0a2a" stroke-width="2" fill="none" />
+
+                <!-- Pink Skull on Hood -->
+                <!-- Bow under skull (Blue Dark) -->
+                <path d="M85 72 L80 78 L90 78 Z" fill="#0a0a2a" />
+                <path d="M115 72 L120 78 L110 78 Z" fill="#0a0a2a" />
+                <circle cx="100" cy="75" r="3" fill="#0a0a2a" />
+
+                <!-- Skull Shape -->
+                <path d="M85 50 Q85 35 100 35 Q115 35 115 50 Q115 62 100 62 Q85 62 85 50 Z" fill="#FFD1DC" />
+                <!-- Skull Teeth (3 cute ones) -->
+                <path d="M92 62 L92 66 L96 66 L96 62" fill="#FFD1DC" />
+                <path d="M98 62 L98 66 L102 66 L102 62" fill="#FFD1DC" />
+                <path d="M104 62 L104 66 L108 66 L108 62" fill="#FFD1DC" />
+
+                <!-- Skull Eyes (Oval, Larger) -->
+                <ellipse cx="92" cy="48" rx="3.5" ry="5" fill="#4a2c4a" />
+                <ellipse cx="108" cy="48" rx="3.5" ry="5" fill="#4a2c4a" />
+            </svg>
+
+            <h1>¿Quieres ser mi San Valentín mi amor?</h1>
+            <p>Harías mi mundo mucho más bonito mamacita 7w7... 💜</p>
+
+            <div class="buttons">
+                <button id="btn-yes" class="btn btn-yes">Sí 💖</button>
+                <button id="btn-no" class="btn btn-no">No 💔</button>
+            </div>
+        </div>
+
+        <!-- Celebration Section (Hidden) -->
+        <div id="celebration-section" class="hidden">
+            <!-- Happy Kuromi SVG -->
+            <svg class="kuromi-icon" viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+                <!-- Hood -->
+                <path d="M40 60 Q20 20 60 40 L50 60 Z" fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+                <path d="M160 60 Q180 20 140 40 L150 60 Z" fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+                <path
+                    d="M50 60 C30 60 20 90 20 110 C20 150 50 170 100 170 C150 170 180 150 180 110 C180 90 170 60 150 60 Q100 40 50 60 Z"
+                    fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+                <circle cx="35" cy="25" r="8" fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+                <circle cx="165" cy="25" r="8" fill="#1A1A1A" stroke="#0a0a2a" stroke-width="2" />
+
+                <!-- Face -->
+                <ellipse cx="100" cy="115" rx="60" ry="45" fill="#FFFFFF" stroke="#0a0a2a" stroke-width="2" />
+
+                <!-- Happy Eyes (Closed Arcs) -->
+                <path d="M70 115 Q80 105 90 115" stroke="#1A1A1A" stroke-width="3" fill="none" />
+                <path d="M110 115 Q120 105 130 115" stroke="#1A1A1A" stroke-width="3" fill="none" />
+
+                <!-- Cheeks (Blush) -->
+                <ellipse cx="65" cy="125" rx="6" ry="4" fill="#FFD1DC" opacity="0.6" />
+                <ellipse cx="135" cy="125" rx="6" ry="4" fill="#FFD1DC" opacity="0.6" />
+
+                <!-- Nose -->
+                <ellipse cx="100" cy="125" rx="4" ry="2.5" fill="#ff99cc" />
+
+                <!-- Happy Mouth -->
+                <path d="M90 135 Q100 145 110 135" stroke="#0a0a2a" stroke-width="2" fill="none" />
+
+                <!-- Pink Skull -->
+                <!-- Bow under skull -->
+                <path d="M85 72 L80 78 L90 78 Z" fill="#0a0a2a" />
+                <path d="M115 72 L120 78 L110 78 Z" fill="#0a0a2a" />
+                <circle cx="100" cy="75" r="3" fill="#0a0a2a" />
+
+                <path d="M85 50 Q85 35 100 35 Q115 35 115 50 Q115 62 100 62 Q85 62 85 50 Z" fill="#FFD1DC" />
+                <path d="M92 62 L92 66 L96 66 L96 62" fill="#FFD1DC" />
+                <path d="M98 62 L98 66 L102 66 L102 62" fill="#FFD1DC" />
+                <path d="M104 62 L104 66 L108 66 L108 62" fill="#FFD1DC" />
+
+                <ellipse cx="92" cy="48" rx="3.5" ry="5" fill="#4a2c4a" />
+                <ellipse cx="108" cy="48" rx="3.5" ry="5" fill="#4a2c4a" />
+            </svg>
+            <h1>¡Sabía que dirías que sí! 💖</h1>
+            <p>¡Eres lo mejor que me ha pasadoooooo! ✨</p>
+        </div>
+
+        <!-- Rejection Section (Hidden) -->
+        <div id="rejection-section" class="hidden">
+            <!-- Sad Kuromi SVG -->
+            <svg class="kuromi-icon" viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+                <!-- Hood (Slightly Droopy Ears) -->
+                <path d="M30 70 Q20 40 50 60 L50 70 Z" fill="#333" stroke="#0a0a2a" stroke-width="2" />
+                <path d="M170 70 Q180 40 150 60 L150 70 Z" fill="#333" stroke="#0a0a2a" stroke-width="2" />
+                <path
+                    d="M50 60 C30 60 20 90 20 110 C20 150 50 170 100 170 C150 170 180 150 180 110 C180 90 170 60 150 60 Q100 40 50 60 Z"
+                    fill="#333" stroke="#0a0a2a" stroke-width="2" />
+                <circle cx="25" cy="50" r="8" fill="#333" stroke="#0a0a2a" stroke-width="2" />
+                <circle cx="175" cy="50" r="8" fill="#333" stroke="#0a0a2a" stroke-width="2" />
+
+                <!-- Face -->
+                <ellipse cx="100" cy="115" rx="60" ry="45" fill="#ddd" stroke="#0a0a2a" stroke-width="2" />
+
+                <!-- Sad Eyes (Teary) -->
+                <circle cx="75" cy="115" r="6" fill="#555" />
+                <circle cx="125" cy="115" r="6" fill="#555" />
+                <circle cx="77" cy="113" r="2" fill="#fff" />
+                <circle cx="127" cy="113" r="2" fill="#fff" />
+
+                <!-- Nose -->
+                <ellipse cx="100" cy="125" rx="4" ry="2.5" fill="#aaa" />
+
+                <!-- Sad Mouth -->
+                <path d="M90 140 Q100 135 110 140" stroke="#555" stroke-width="2" fill="none" />
+
+                <!-- Skull (Grayed out) -->
+                <path d="M85 50 Q85 35 100 35 Q115 35 115 50 Q115 62 100 62 Q85 62 85 50 Z" fill="#aaa" />
+                <path d="M92 62 L92 66 L96 66 L96 62" fill="#aaa" />
+                <path d="M98 62 L98 66 L102 66 L102 62" fill="#aaa" />
+                <path d="M104 62 L104 66 L108 66 L108 62" fill="#aaa" />
+
+                <ellipse cx="92" cy="48" rx="3.5" ry="5" fill="#555" />
+                <ellipse cx="108" cy="48" rx="3.5" ry="5" fill="#555" />
+            </svg>
+            <h1>Oh... entiendo... 💔</h1>
+            <p>Está bien, gracias por ser sincera me ire a matar...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

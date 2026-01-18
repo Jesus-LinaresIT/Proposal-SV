@@ -1,0 +1,170 @@
+/* Kuromi Inspired Palette */
+:root {
+    --color-bg-gradient-start: #f3e6ff; /* Very light lilac */
+    --color-bg-gradient-end: #ffe6ee;   /* Very light pink */
+    --color-primary: #E0B0FF;           /* Lilac */
+    --color-secondary: #FFD1DC;         /* Pastel Pink */
+    --color-accent: #1A1A1A;            /* Black (Kuromi style) */
+    --color-text: #4a4a4a;              /* Soft dark gray for text */
+    --color-white: #ffffff;
+    --font-heading: 'Pacifico', cursive;
+    --font-body: 'Quicksand', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background: linear-gradient(135deg, var(--color-bg-gradient-start), var(--color-bg-gradient-end));
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: var(--color-text);
+    transition: background 1s ease, filter 1s ease;
+}
+
+.container {
+    text-align: center;
+    position: relative;
+    z-index: 10;
+    padding: 2rem;
+    max-width: 90%;
+}
+
+/* Typography */
+h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    color: var(--color-accent);
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 0px var(--color-secondary);
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.btn {
+    padding: 1rem 2.5rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-weight: bold;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-yes {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: 2px solid var(--color-primary);
+}
+
+.btn-yes:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(224, 176, 255, 0.4);
+}
+
+.btn-no {
+    background-color: var(--color-white);
+    color: var(--color-accent);
+    border: 2px solid var(--color-accent);
+}
+
+.btn-no:hover {
+    transform: scale(0.95);
+    background-color: #f0f0f0;
+}
+
+/* Illustrations & Icons */
+.kuromi-icon {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 1rem;
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+    animation: float 3s ease-in-out infinite;
+}
+
+/* States */
+.hidden {
+    display: none;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.visible {
+    display: block;
+    animation: fadeIn 0.8s forwards;
+}
+
+/* Celebration Mode */
+.celebration-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.heart {
+    position: absolute;
+    color: var(--color-secondary);
+    font-size: 2rem;
+    animation: floatUp 4s linear infinite;
+    opacity: 0;
+}
+
+/* Sad Mode */
+body.sad-mode {
+    filter: grayscale(0.8) brightness(0.9);
+    background: #2a2a2a; /* Darker background fallback */
+}
+
+body.sad-mode h1 {
+    color: #555;
+    text-shadow: none;
+}
+
+/* Animations */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+    20% { opacity: 1; }
+    100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    h1 { font-size: 2rem; }
+    .buttons { flex-direction: column; gap: 1rem; }
+    .btn { width: 100%; }
+}
